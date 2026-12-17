@@ -1,0 +1,482 @@
+[
+  {
+    "dataset_split": "train",
+    "session_id": "train-norm-000",
+    "client_ip": "192.168.1.10",
+    "username": "steisi",
+    "is_attack": 0,
+    "scenario": "normal_user"
+  },
+  {
+    "dataset_split": "train",
+    "session_id": "train-norm-001",
+    "client_ip": "192.168.1.11",
+    "username": "steisi",
+    "is_attack": 0,
+    "scenario": "normal_fast_browse"
+  },
+  {
+    "dataset_split": "train",
+    "session_id": "train-norm-002",
+    "client_ip": "192.168.1.12",
+    "username": "eno",
+    "is_attack": 0,
+    "scenario": "normal_user"
+  },
+  {
+    "dataset_split": "train",
+    "session_id": "train-norm-003",
+    "client_ip": "192.168.1.13",
+    "username": "eno",
+    "is_attack": 0,
+    "scenario": "normal_user"
+  },
+  {
+    "dataset_split": "train",
+    "session_id": "train-norm-004",
+    "client_ip": "192.168.1.14",
+    "username": "gena",
+    "is_attack": 0,
+    "scenario": "normal_user"
+  },
+  {
+    "dataset_split": "train",
+    "session_id": "train-norm-005",
+    "client_ip": "192.168.1.15",
+    "username": "anja",
+    "is_attack": 0,
+    "scenario": "normal_user"
+  },
+  {
+    "dataset_split": "train",
+    "session_id": "train-norm-006",
+    "client_ip": "192.168.1.16",
+    "username": "steisi",
+    "is_attack": 0,
+    "scenario": "normal_user"
+  },
+  {
+    "dataset_split": "train",
+    "session_id": "train-norm-007",
+    "client_ip": "192.168.1.17",
+    "username": "eno",
+    "is_attack": 0,
+    "scenario": "normal_user"
+  },
+  {
+    "dataset_split": "train",
+    "session_id": "train-norm-008",
+    "client_ip": "192.168.1.18",
+    "username": "eno",
+    "is_attack": 0,
+    "scenario": "normal_fast_browse"
+  },
+  {
+    "dataset_split": "train",
+    "session_id": "train-norm-009",
+    "client_ip": "192.168.1.19",
+    "username": "eno",
+    "is_attack": 0,
+    "scenario": "normal_user"
+  },
+  {
+    "dataset_split": "train",
+    "session_id": "train-norm-010",
+    "client_ip": "192.168.1.20",
+    "username": "steisi",
+    "is_attack": 0,
+    "scenario": "normal_user"
+  },
+  {
+    "dataset_split": "train",
+    "session_id": "train-norm-011",
+    "client_ip": "192.168.1.21",
+    "username": "steisi",
+    "is_attack": 0,
+    "scenario": "normal_user"
+  },
+  {
+    "dataset_split": "train",
+    "session_id": "train-norm-012",
+    "client_ip": "192.168.1.22",
+    "username": "anja",
+    "is_attack": 0,
+    "scenario": "normal_user"
+  },
+  {
+    "dataset_split": "train",
+    "session_id": "train-norm-013",
+    "client_ip": "192.168.1.23",
+    "username": "steisi",
+    "is_attack": 0,
+    "scenario": "normal_user"
+  },
+  {
+    "dataset_split": "train",
+    "session_id": "train-norm-014",
+    "client_ip": "192.168.1.24",
+    "username": "eno",
+    "is_attack": 0,
+    "scenario": "normal_user"
+  },
+  {
+    "dataset_split": "train",
+    "session_id": "train-norm-015",
+    "client_ip": "192.168.1.25",
+    "username": "gena",
+    "is_attack": 0,
+    "scenario": "normal_user"
+  },
+  {
+    "dataset_split": "train",
+    "session_id": "train-norm-016",
+    "client_ip": "192.168.1.26",
+    "username": "gena",
+    "is_attack": 0,
+    "scenario": "normal_fast_browse"
+  },
+  {
+    "dataset_split": "train",
+    "session_id": "train-norm-017",
+    "client_ip": "192.168.1.27",
+    "username": "gena",
+    "is_attack": 0,
+    "scenario": "normal_user"
+  },
+  {
+    "dataset_split": "train",
+    "session_id": "train-norm-018",
+    "client_ip": "192.168.1.28",
+    "username": "eno",
+    "is_attack": 0,
+    "scenario": "normal_fast_browse"
+  },
+  {
+    "dataset_split": "train",
+    "session_id": "train-norm-019",
+    "client_ip": "192.168.1.29",
+    "username": "eno",
+    "is_attack": 0,
+    "scenario": "normal_user"
+  },
+  {
+    "dataset_split": "train",
+    "session_id": "train-atk-000",
+    "client_ip": "10.0.0.50",
+    "username": "steisi",
+    "is_attack": 1,
+    "scenario": "brute_force_failed_only"
+  },
+  {
+    "dataset_split": "train",
+    "session_id": "train-atk-001",
+    "client_ip": "10.0.0.51",
+    "username": "anja",
+    "is_attack": 1,
+    "scenario": "brute_force_success"
+  },
+  {
+    "dataset_split": "train",
+    "session_id": "train-atk-002",
+    "client_ip": "10.0.0.52",
+    "username": "eno",
+    "is_attack": 1,
+    "scenario": "brute_force_success"
+  },
+  {
+    "dataset_split": "train",
+    "session_id": "train-atk-003",
+    "client_ip": "10.0.0.53",
+    "username": "anja",
+    "is_attack": 1,
+    "scenario": "brute_force_success"
+  },
+  {
+    "dataset_split": "train",
+    "session_id": "train-atk-004",
+    "client_ip": "10.0.0.54",
+    "username": "eno",
+    "is_attack": 1,
+    "scenario": "brute_force_success"
+  },
+  {
+    "dataset_split": "train",
+    "session_id": "train-atk-005",
+    "client_ip": "10.0.0.55",
+    "username": "gena",
+    "is_attack": 1,
+    "scenario": "brute_force_success"
+  },
+  {
+    "dataset_split": "train",
+    "session_id": "train-atk-006",
+    "client_ip": "10.0.0.56",
+    "username": "steisi",
+    "is_attack": 1,
+    "scenario": "brute_force_success"
+  },
+  {
+    "dataset_split": "train",
+    "session_id": "train-atk-007",
+    "client_ip": "10.0.0.57",
+    "username": "gena",
+    "is_attack": 1,
+    "scenario": "brute_force_failed_only"
+  },
+  {
+    "dataset_split": "train",
+    "session_id": "train-atk-008",
+    "client_ip": "10.0.0.58",
+    "username": "anja",
+    "is_attack": 1,
+    "scenario": "brute_force_success"
+  },
+  {
+    "dataset_split": "train",
+    "session_id": "train-atk-009",
+    "client_ip": "10.0.0.59",
+    "username": "anja",
+    "is_attack": 1,
+    "scenario": "brute_force_success"
+  },
+  {
+    "dataset_split": "test",
+    "session_id": "test-norm-000",
+    "client_ip": "192.168.1.10",
+    "username": "gena",
+    "is_attack": 0,
+    "scenario": "normal_fast_browse"
+  },
+  {
+    "dataset_split": "test",
+    "session_id": "test-norm-001",
+    "client_ip": "192.168.1.11",
+    "username": "eno",
+    "is_attack": 0,
+    "scenario": "normal_user"
+  },
+  {
+    "dataset_split": "test",
+    "session_id": "test-norm-002",
+    "client_ip": "192.168.1.12",
+    "username": "anja",
+    "is_attack": 0,
+    "scenario": "normal_fast_browse"
+  },
+  {
+    "dataset_split": "test",
+    "session_id": "test-norm-003",
+    "client_ip": "192.168.1.13",
+    "username": "anja",
+    "is_attack": 0,
+    "scenario": "normal_fast_browse"
+  },
+  {
+    "dataset_split": "test",
+    "session_id": "test-norm-004",
+    "client_ip": "192.168.1.14",
+    "username": "eno",
+    "is_attack": 0,
+    "scenario": "normal_user"
+  },
+  {
+    "dataset_split": "test",
+    "session_id": "test-norm-005",
+    "client_ip": "192.168.1.15",
+    "username": "eno",
+    "is_attack": 0,
+    "scenario": "normal_fast_browse"
+  },
+  {
+    "dataset_split": "test",
+    "session_id": "test-norm-006",
+    "client_ip": "192.168.1.16",
+    "username": "eno",
+    "is_attack": 0,
+    "scenario": "normal_fast_browse"
+  },
+  {
+    "dataset_split": "test",
+    "session_id": "test-norm-007",
+    "client_ip": "192.168.1.17",
+    "username": "steisi",
+    "is_attack": 0,
+    "scenario": "normal_user"
+  },
+  {
+    "dataset_split": "test",
+    "session_id": "test-norm-008",
+    "client_ip": "192.168.1.18",
+    "username": "gena",
+    "is_attack": 0,
+    "scenario": "normal_user"
+  },
+  {
+    "dataset_split": "test",
+    "session_id": "test-norm-009",
+    "client_ip": "192.168.1.19",
+    "username": "eno",
+    "is_attack": 0,
+    "scenario": "normal_user"
+  },
+  {
+    "dataset_split": "test",
+    "session_id": "test-norm-010",
+    "client_ip": "192.168.1.20",
+    "username": "eno",
+    "is_attack": 0,
+    "scenario": "normal_user"
+  },
+  {
+    "dataset_split": "test",
+    "session_id": "test-norm-011",
+    "client_ip": "192.168.1.21",
+    "username": "gena",
+    "is_attack": 0,
+    "scenario": "normal_fast_browse"
+  },
+  {
+    "dataset_split": "test",
+    "session_id": "test-norm-012",
+    "client_ip": "192.168.1.22",
+    "username": "gena",
+    "is_attack": 0,
+    "scenario": "normal_user"
+  },
+  {
+    "dataset_split": "test",
+    "session_id": "test-norm-013",
+    "client_ip": "192.168.1.23",
+    "username": "eno",
+    "is_attack": 0,
+    "scenario": "normal_user"
+  },
+  {
+    "dataset_split": "test",
+    "session_id": "test-norm-014",
+    "client_ip": "192.168.1.24",
+    "username": "eno",
+    "is_attack": 0,
+    "scenario": "normal_user"
+  },
+  {
+    "dataset_split": "test",
+    "session_id": "test-norm-015",
+    "client_ip": "192.168.1.25",
+    "username": "anja",
+    "is_attack": 0,
+    "scenario": "normal_user"
+  },
+  {
+    "dataset_split": "test",
+    "session_id": "test-norm-016",
+    "client_ip": "192.168.1.26",
+    "username": "anja",
+    "is_attack": 0,
+    "scenario": "normal_user"
+  },
+  {
+    "dataset_split": "test",
+    "session_id": "test-norm-017",
+    "client_ip": "192.168.1.27",
+    "username": "anja",
+    "is_attack": 0,
+    "scenario": "normal_fast_browse"
+  },
+  {
+    "dataset_split": "test",
+    "session_id": "test-norm-018",
+    "client_ip": "192.168.1.28",
+    "username": "steisi",
+    "is_attack": 0,
+    "scenario": "normal_user"
+  },
+  {
+    "dataset_split": "test",
+    "session_id": "test-norm-019",
+    "client_ip": "192.168.1.29",
+    "username": "steisi",
+    "is_attack": 0,
+    "scenario": "normal_fast_browse"
+  },
+  {
+    "dataset_split": "test",
+    "session_id": "test-atk-000",
+    "client_ip": "10.0.0.50",
+    "username": "eno",
+    "is_attack": 1,
+    "scenario": "brute_force_failed_only"
+  },
+  {
+    "dataset_split": "test",
+    "session_id": "test-atk-001",
+    "client_ip": "10.0.0.51",
+    "username": "gena",
+    "is_attack": 1,
+    "scenario": "brute_force_failed_only"
+  },
+  {
+    "dataset_split": "test",
+    "session_id": "test-atk-002",
+    "client_ip": "10.0.0.52",
+    "username": "steisi",
+    "is_attack": 1,
+    "scenario": "brute_force_success"
+  },
+  {
+    "dataset_split": "test",
+    "session_id": "test-atk-003",
+    "client_ip": "10.0.0.53",
+    "username": "anja",
+    "is_attack": 1,
+    "scenario": "brute_force_success"
+  },
+  {
+    "dataset_split": "test",
+    "session_id": "test-atk-004",
+    "client_ip": "10.0.0.54",
+    "username": "steisi",
+    "is_attack": 1,
+    "scenario": "brute_force_success"
+  },
+  {
+    "dataset_split": "test",
+    "session_id": "test-atk-005",
+    "client_ip": "10.0.0.55",
+    "username": "anja",
+    "is_attack": 1,
+    "scenario": "brute_force_success"
+  },
+  {
+    "dataset_split": "test",
+    "session_id": "test-atk-006",
+    "client_ip": "10.0.0.56",
+    "username": "eno",
+    "is_attack": 1,
+    "scenario": "brute_force_success"
+  },
+  {
+    "dataset_split": "test",
+    "session_id": "test-atk-007",
+    "client_ip": "10.0.0.57",
+    "username": "eno",
+    "is_attack": 1,
+    "scenario": "brute_force_success"
+  },
+  {
+    "dataset_split": "test",
+    "session_id": "test-atk-008",
+    "client_ip": "10.0.0.58",
+    "username": "eno",
+    "is_attack": 1,
+    "scenario": "brute_force_failed_only"
+  },
+  {
+    "dataset_split": "test",
+    "session_id": "test-atk-009",
+    "client_ip": "10.0.0.59",
+    "username": "gena",
+    "is_attack": 1,
+    "scenario": "brute_force_success"
+  }
+]
